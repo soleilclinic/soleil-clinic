@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soleil AI Social — Professional</title>
+<style>
+:root{--ink:#172b32;--muted:#718087;--line:#e6eceb;--paper:#f6f9f8;--white:#fff;--teal:#1d7774;--mint:#e7f3ef;--sand:#f4eee2;--orange:#d18a55;--shadow:0 12px 35px rgba(26,55,56,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}
+.shell{display:grid;grid-template-columns:248px 1fr;min-height:100vh}.side{background:#fff;border-right:1px solid var(--line);padding:25px 17px;display:flex;flex-direction:column;gap:28px}
+.brand{display:flex;align-items:center;gap:11px;padding:0 10px}.mark{width:37px;height:37px;border-radius:12px;background:linear-gradient(145deg,#dcefe7,#f3e4cc);display:grid;place-items:center;color:#28736e;font-size:20px}.brand strong{font-size:16px;letter-spacing:.12em}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.18em}
+.navlabel{color:#9aa6a7;font-size:10px;font-weight:700;letter-spacing:.14em;padding:0 12px;margin-bottom:7px}.nav{display:grid;gap:4px}.nav button{display:flex;align-items:center;gap:12px;background:transparent;color:#66777b;padding:11px 12px;border-radius:10px;text-align:left}.nav button.active,.nav button:hover{background:var(--mint);color:var(--teal);font-weight:650}.ico{width:19px;text-align:center;font-size:16px}.sidefoot{margin-top:auto;background:#f7f5ef;padding:14px;border-radius:14px}.sidefoot b{font-size:12px}.sidefoot p{font-size:11px;color:var(--muted);margin:5px 0 10px}.main{min-width:0}.top{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px}.crumb{color:var(--muted);font-size:12px}.user{display:flex;align-items:center;gap:10px;font-weight:600}.avatar{width:34px;height:34px;border-radius:50%;background:var(--sand);display:grid;place-items:center;color:#92653e}
+.content{max-width:1450px;margin:auto;padding:30px 34px 55px}.welcome{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:25px}.eyebrow{color:var(--teal);font-size:10px;letter-spacing:.18em;font-weight:800}.welcome h1{font-size:28px;letter-spacing:-.04em;margin:5px 0}.welcome p{color:var(--muted);margin:0}.btn{padding:10px 15px;border-radius:10px;font-weight:650}.primary{background:var(--teal);color:#fff}.secondary{background:#fff;border:1px solid var(--line);color:var(--ink)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.stat{padding:17px 18px}.stathead{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:27px;margin:9px 0 2px;letter-spacing:-.04em}.trend{font-size:11px;color:var(--teal)}.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:16px}.panel{padding:19px}.panelhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.panelhead h2{font-size:15px;margin:0}.panelhead span{font-size:11px;color:var(--muted)}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.quick button{background:#f7faf9;border:1px solid var(--line);border-radius:12px;padding:15px;text-align:left;color:var(--ink)}.quick button:hover{border-color:#a8ccc3;background:#f0f7f4}.quick i{font-style:normal;font-size:21px}.quick b{display:block;margin:8px 0 3px;font-size:12px}.quick small{color:var(--muted);font-size:10px}.approval{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.thumb{width:48px;height:48px;border-radius:10px;background:linear-gradient(140deg,#d6e9e2,#f3e5d4);display:grid;place-items:center;font-size:20px;flex:none}.approval .meta{min-width:0;flex:1}.approval b{display:block;font-size:12px}.approval small{color:var(--muted);font-size:10px}.pill{font-size:10px;padding:4px 8px;border-radius:20px;background:#fff1df;color:#9a642f;font-weight:700}.pill.ok{background:#e6f4ed;color:#27765d}.platforms{display:flex;gap:7px}.platform{font-size:10px;padding:4px 7px;border-radius:6px;background:#f2f5f4;color:#617276}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{font-size:10px;color:var(--muted);text-align:center;padding:6px}.date{min-height:68px;border:1px solid #edf1f0;border-radius:8px;padding:6px;font-size:11px;background:#fff}.date.today{border-color:var(--teal);background:#f1f8f5}.event{margin-top:5px;border-radius:5px;padding:3px 4px;background:#e5f1ed;color:#2a716b;font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.event.gold{background:#f6eee2;color:#94663c}
+.view{display:none}.view.active{display:block}.formgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.field{margin:14px 0}.field label{display:block;font-weight:650;font-size:12px;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px;background:#fff;color:var(--ink)}textarea{min-height:115px;resize:vertical}.checks{display:flex;gap:8px;flex-wrap:wrap}.check{border:1px solid var(--line);border-radius:9px;padding:8px 11px;background:#fff;font-size:12px}.check.on{border-color:#83b9aa;background:var(--mint);color:var(--teal)}.preview{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fafcfb}.previewvisual{height:180px;border-radius:9px;background:linear-gradient(135deg,#d8e9e2,#f5e8d7);display:grid;place-items:center;font-size:35px;color:#54847b;margin-bottom:12px}.notice{padding:12px 14px;background:#f7f5ef;border-radius:10px;color:#806c53;font-size:11px;margin-top:12px}.toast{position:fixed;bottom:22px;right:22px;background:#173e3d;color:white;padding:12px 17px;border-radius:10px;box-shadow:var(--shadow);display:none;z-index:5}.empty{color:var(--muted);font-size:12px;padding:18px;text-align:center}
+@media(max-width:900px){.shell{grid-template-columns:70px 1fr}.side{padding:20px 9px}.brand{padding:0;justify-content:center}.brand div:last-child,.navlabel,.nav button span:last-child,.sidefoot{display:none}.nav button{justify-content:center;padding:12px 5px}.grid,.formgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.content{padding:24px 18px}.top{padding:0 18px}}
+@media(max-width:560px){.welcome{display:block}.welcome .btn{margin-top:15px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:22px}.quick{grid-template-columns:1fr}.top{height:62px}.content{padding:20px 13px}.calendar .date{min-height:54px;padding:4px}.date .event{font-size:8px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="side">
+ <div class="brand"><div class="mark">☼</div><div><strong>SOLEIL</strong><small>AI SOCIAL STUDIO</small></div></div>
+ <div><div class="navlabel">WORKSPACE</div><nav class="nav">
+  <button class="active" data-view="dashboard"><span class="ico">⌂</span><span>Dashboard</span></button>
+  <button data-view="create"><span class="ico">✦</span><span>Krijo përmbajtje</span></button>
+  <button data-view="calendar"><span class="ico">▦</span><span>Kalendari</span></button>
+  <button data-view="approvals"><span class="ico">✓</span><span>Aprovimet</span></button>
+  <button data-view="library"><span class="ico">▧</span><span>Media Library</span></button>
+ </nav></div>
+ <div><div class="navlabel">MANAGEMENT</div><nav class="nav">
+  <button data-view="channels"><span class="ico">◎</span><span>Rrjetet sociale</span></button>
+  <button data-view="analytics"><span class="ico">↗</span><span>Analitika</span></button>
+  <button data-view="settings"><span class="ico">⚙</span><span>Settings</span></button>
+ </nav></div>
+ <div class="sidefoot"><b>Professional workspace</b><p>Publikimet dalin vetëm pas aprovimit të administratorit.</p><span class="pill ok">Approval mode aktiv</span></div>
+</aside>
+<main class="main">
+ <header class="top"><div class="crumb">Soleil Clinic <span style="padding:0 7px;color:#c4ceca">/</span><span id="crumb">Dashboard</span></div><div class="user"><div class="avatar">SC</div><span>Soleil Admin</span></div></header>
+ <div class="content">
+  <section class="view active" id="dashboard">
+   <div class="welcome"><div><div class="eyebrow">SOLEIL CLINIC · SOCIAL COMMAND CENTER</div><h1>Mirë se erdhe në studion tënde.</h1><p>Planifiko, krijo dhe kontrollo komunikimin e klinikës në një vend.</p></div><button class="btn primary" onclick="show('create')">＋ Krijo postim</button></div>
+   <div class="stats">
+    <div class="stat"><div class="stathead">Në pritje të aprovimit <span>◷</span></div><strong id="pendingCount">2</strong><div class="trend">Kërkojnë veprimin tënd</div></div>
+    <div class="stat"><div class="stathead">Të planifikuara <span>▦</span></div><strong>5</strong><div class="trend">Për 7 ditët e ardhshme</div></div>
+    <div class="stat"><div class="stathead">Kanale sociale <span>◎</span></div><strong>3</strong><div class="trend">Instagram · Facebook · TikTok</div></div>
+    <div class="stat"><div class="stathead">Postime këtë muaj <span>✦</span></div><strong>12</strong><div class="trend">+18% kundrejt muajit të kaluar</div></div>
+   </div>
+   <div class="grid">
+    <div class="panel"><div class="panelhead"><h2>Fillo shpejt</h2><span>AI content studio</span></div><div class="quick">
+     <button onclick="show('create')"><i>✍️</i><b>Postim edukativ</b><small>Informacion për pacientët</small></button>
+     <button onclick="show('create')"><i>🎬</i><b>Ide për Reels</b><small>Video të shkurtra</small></button>
+     <button onclick="show('create')"><i>📣</i><b>Fushatë promocionale</b><small>Tekst dhe koncept reklame</small></button>
+    </div>
+    <div class="panelhead" style="margin-top:25px"><h2>Kalendari i publikimeve</h2><span>Java aktuale</span></div>
+    <div class="calendar" id="miniCalendar"></div></div>
+    <div class="panel"><div class="panelhead"><h2>Aprovimet e fundit</h2><button class="btn secondary" onclick="show('approvals')" style="padding:6px 9px;font-size:10px">Shiko të gjitha</button></div>
+     <div id="approvalList">
+      <div class="approval"><div class="thumb">🦷</div><div class="meta"><b>5 këshilla për implantet dentare</b><small>Instagram · Postim · Sot</small></div><span class="pill">Në pritje</span></div>
+      <div class="approval"><div class="thumb">✨</div><div class="meta"><b>Transformimi i buzëqeshjes</b><small>Facebook · Carousel · Nesër</small></div><span class="pill">Në pritje</span></div>
+     </div>
+     <div class="notice">Kontrollo saktësinë klinike, privatësinë dhe pëlqimin e pacientit përpara çdo publikimi.</div>
+    </div>
+   </div>
+  </section>
+  <section class="view" id="create">
+   <div class="welcome"><div><div class="eyebrow">AI CONTENT STUDIO</div><h1>Krijo përmbajtje të re</h1><p>Përgatit një postim për rrjetet e Soleil Clinic.</p></div></div>
+   <div class="formgrid">
+    <div class="panel">
+     <div class="field"><label>Çfarë dëshiron të krijosh?</label><select id="kind"><option>Postim edukativ</option><option>Promovim shërbimi</option><option>Instagram Reel / TikTok</option><option>Carousel para/pas</option><option>Story</option></select></div>
+     <div class="field"><label>Tema / shërbimi</label><input id="topic" placeholder="p.sh. Implantet dentare, Full Arch, zbardhimi..."></div>
+     <div class="field"><label>Gjuha</label><select id="language"><option>Shqip</option><option>Italiano</option><option>English</option></select></div>
+     <div class="field"><label>Publiko në</label><div class="checks"><button class="check on" data-channel="Instagram">◎ Instagram</button><button class="check on" data-channel="Facebook">f Facebook</button><button class="check on" data-channel="TikTok">♪ TikTok</button></div></div>
+     <div class="field"><label>Udhëzim shtesë (opsionale)</label><textarea id="brief" placeholder="Toni, audienca, oferta ose mesazhi që dëshiron të përcjellësh..."></textarea></div>
+     <button class="btn primary" onclick="generateDraft()">✦ Gjenero draft demonstrues</button>
+     <div class="notice">Ky prototip demonstron rrjedhën e punës. Gjenerimi real me AI aktivizohet pasi të lidhet OpenAI API.</div>
+    </div>
+    <div class="panel"><div class="panelhead"><h2>Parapamja e postimit</h2><span class="pill">Draft</span></div>
+     <div class="preview"><div class="previewvisual">☼</div><b id="previewTitle">Soleil Clinic</b><p id="previewText" style="color:#66777b">Drafti yt do të shfaqet këtu. Zgjidh temën dhe gjenero përmbajtjen.</p><div class="platforms"><span class="platform">Instagram</span><span class="platform">Facebook</span></div></div>
+     <div class="field"><label>Data e planifikuar</label><input type="datetime-local" id="schedule"></div>
+     <button class="btn secondary" style="width:100%" onclick="saveDraft()">Ruaj dhe dërgo për aprovim →</button>
+    </div>
+   </div>
+  </section>
+  <section class="view" id="calendar">
+   <div class="welcome"><div><div class="eyebrow">CONTENT PLANNER</div><h1>Kalendari editorial</h1><p>Organizo publikimet e ardhshme të klinikës.</p></div><button class="btn primary" onclick="show('create')">＋ Shto postim</button></div>
+   <div class="panel"><div class="panelhead"><h2>Dhjetor 2026</h2><span>Pamje mujore · Demo</span></div><div class="calendar" id="fullCalendar"></div></div>
+  </section>
+  <section class="view" id="approvals">
+   <div class="welcome"><div><div class="eyebrow">PUBLISHING CONTROL</div><h1>Qendra e aprovimeve</h1><p>Asnjë postim nuk publikohet pa miratimin tënd.</p></div></div>
+   <div class="panel"><div class="panelhead"><h2>Postimet në pritje</h2><span id="approvalTotal">2 elemente</span></div><div id="allApprovals"></div></div>
+  </section>
+  <section class="view" id="library">
+   <div class="welcome"><div><div class="eyebrow">ASSET MANAGEMENT</div><h1>Media Library</h1><p>Hapësira për fotografitë, videot dhe materialet e markës.</p></div></div>
+   <div class="panel"><div class="empty">Biblioteka është gati për t'u lidhur me storage. Në versionin e plotë do të ketë ngarkim fotosh/videosh, etiketa, kërkim dhe organizim sipas trajtimit.</div></div>
+  </section>
+  <section class="view" id="channels">
+   <div class="welcome"><div><div class="eyebrow">CONNECTED ACCOUNTS</div><h1>Rrjetet sociale</h1><p>Llogaritë që do të lidhen me Soleil AI Social.</p></div></div>
+   <div class="grid">
+    <div class="panel"><div class="approval"><div class="thumb">◎</div><div class="meta"><b>Instagram</b><small>Lidhje zyrtare Meta OAuth</small></div><span class="pill">Pa lidhur</span></div>
+    <div class="approval"><div class="thumb">f</div><div class="meta"><b>Facebook Page</b><small>Meta Graph API</small></div><span class="pill">Pa lidhur</span></div>
+    <div class="approval"><div class="thumb">♪</div><div class="meta"><b>TikTok</b><small>Content Posting API</small></div><span class="pill">Pa lidhur</span></div>
+    <div class="notice">Lidhja kërkon autorizim nga administratori i llogarive dhe kredenciale të vlefshme të aplikacioneve Meta/TikTok.</div></div>
+    <div class="panel"><h2 style="font-size:15px">Rregulli i publikimit</h2><p style="color:#718087">Approval required</p><span class="pill ok">Aktiv</span><p style="font-size:12px;color:#718087">Postimet mund të kalojnë në statusin “Gati për publikim” vetëm pasi të aprovohen.</p></div>
+   </div>
+  </section>
+  <section class="view" id="analytics">
+   <div class="welcome"><div><div class="eyebrow">PERFORMANCE</div><h1>Analitika</h1><p>Mat performancën e përmbajtjes në të gjitha kanalet.</p></div></div>
+   <div class="panel"><div class="empty">Grafikët e reach, engagement, saves, clicks dhe rritjes së audiencës shfaqen pasi të lidhen llogaritë sociale. Të dhënat aktuale nuk simulohen si rezultate reale.</div></div>
+  </section>
+  <section class="view" id="settings">
+   <div class="welcome"><div><div class="eyebrow">WORKSPACE SETTINGS</div><h1>Cilësimet</h1><p>Identiteti, gjuha dhe siguria e platformës.</p></div></div>
+   <div class="panel"><div class="field"><label>Emri i workspace</label><input value="Soleil Clinic" readonly></div><div class="field"><label>Zona kohore</label><input value="Europe/Tirane" readonly></div><div class="field"><label>Rregulli i publikimit</label><input value="Manual approval required" readonly></div><div class="notice">Përpara prodhimit do të konfigurohen përdoruesit, rolet, autentikimi, çelësat API dhe politikat e ruajtjes së të dhënave.</div></div>
+  </section>
+ </div>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const names={dashboard:"Dashboard",create:"Krijo përmbajtje",calendar:"Kalendari",approvals:"Aprovimet",library:"Media Library",channels:"Rrjetet sociale",analytics:"Analitika",settings:"Settings"};
+let drafts=[];
+function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));document.getElementById('crumb').textContent=names[id];if(id==='approvals')renderApprovals();window.scrollTo(0,0)}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
+document.querySelectorAll('[data-channel]').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('on')));
+function toast(t){let el=document.getElementById('toast');el.textContent=t;el.style.display='block';setTimeout(()=>el.style.display='none',2600)}
+function generateDraft(){let topic=document.getElementById('topic').value.trim()||'kujdesi për buzëqeshjen';let lang=document.getElementById('language').value;let title=topic.charAt(0).toUpperCase()+topic.slice(1);let copy=lang==='Shqip'?`Buzëqeshja juaj meriton kujdes profesional. Te Soleil Clinic, çdo plan trajtimi nis me një vlerësim individual dhe komunikim të qartë për alternativat e mundshme.\\n\\nNa kontaktoni për një konsultë informuese.\\n\\n#SoleilClinic #DentalCare #Smile`:lang==='Italiano'?`Il tuo sorriso merita attenzione professionale. Da Soleil Clinic, ogni percorso inizia con una valutazione personalizzata e informazioni chiare sulle possibili opzioni.\\n\\nContattaci per una consulenza.\\n\\n#SoleilClinic #DentalCare`:`Your smile deserves professional care. At Soleil Clinic, every treatment journey starts with an individual assessment and clear information about available options.\\n\\nContact us to arrange a consultation.\\n\\n#SoleilClinic #DentalCare`;document.getElementById('previewTitle').textContent=title;document.getElementById('previewText').textContent=copy;toast('U krijua një draft demonstrues.')}
+function saveDraft(){let topic=document.getElementById('topic').value.trim();if(!topic){toast('Shkruaj fillimisht temën e postimit.');return}let channels=[...document.querySelectorAll('[data-channel].on')].map(x=>x.dataset.channel);drafts.push({topic,channels,status:'Në pritje',kind:document.getElementById('kind').value});document.getElementById('pendingCount').textContent=2+drafts.length;document.getElementById('approvalTotal').textContent=(2+drafts.length)+' elemente';toast('Drafti u ruajt në pritje të aprovimit.');show('approvals')}
+function renderApprovals(){let base=[{topic:'5 këshilla për implantet dentare',channels:['Instagram'],kind:'Postim edukativ'},{topic:'Transformimi i buzëqeshjes',channels:['Facebook'],kind:'Carousel'}].concat(drafts);let html=base.map((d,i)=>`<div class="approval"><div class="thumb">🦷</div><div class="meta"><b>${d.topic}</b><small>${d.channels.join(' · ')} · ${d.kind}</small></div><span class="pill">Në pritje</span><button class="btn primary" style="padding:6px 9px;font-size:10px" onclick="approve(${i})">Aprovo</button><button class="btn secondary" style="padding:6px 9px;font-size:10px" onclick="reject(${i})">Refuzo</button></div>`).join('');document.getElementById('allApprovals').innerHTML=html;document.getElementById('approvalTotal').textContent=base.length+' elemente'}
+function approve(i){toast('Aprovimi u regjistrua në prototip. Publikimi real kërkon integrimet sociale.');}
+function reject(i){toast('Drafti u shënua për rishikim.');}
+function buildCalendar(id,days=35){let el=document.getElementById(id);let heads=['Hën','Mar','Mër','Enj','Pre','Sht','Die'];el.innerHTML=heads.map(x=>`<div class="day">${x}</div>`).join('');for(let i=1;i<=days;i++){let e=(i===3?'<div class="event">Implantet</div>':i===6?'<div class="event gold">Smile story</div>':i===12?'<div class="event">Reel</div>':'');el.innerHTML+=`<div class="date ${i===1?'today':''}">${i}${e}</div>`}}
+buildCalendar('miniCalendar',14);buildCalendar('fullCalendar',31);
+</script>
+</body></html>

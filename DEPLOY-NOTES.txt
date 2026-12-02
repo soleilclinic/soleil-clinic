@@ -1,0 +1,4 @@
+Soleil AI Social static prototype.
+Upload this ZIP to https://vercel.com/drop using Vercel Drop.
+The index.html file is at the ZIP root for static hosting.
+This is a UI prototype only; live AI, database, OAuth and social publishing are not connected.
